@@ -3,6 +3,10 @@
 The Automated Inventory Management System is a web application that improves efficiency
 for companies to manage employee information. The AIMS application allows management to keep track of total employees, employee information, employee salary, leave dates, and departments.
 
+![Inventory Management](https://github.com/lapointek/inventory-system/blob/main/images/inventorymanagement1.png?raw=true)
+<br><br>
+![Inventory Management](https://github.com/lapointek/inventory-system/blob/main/images/inventorymanagement2.png?raw=true)
+
 ## 1. Install Required Software if Needed
 
 ### server
